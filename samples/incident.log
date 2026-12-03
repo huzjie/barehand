@@ -1,0 +1,10 @@
+2026-12-03T09:00:01 INFO gateway ready
+2026-12-03T09:00:02 INFO billing warmup
+2026-12-03T09:01:11 WARN billing slow upstream 812ms
+2026-12-03T09:01:19 ERROR billing charge failed code=502
+2026-12-03T09:02:03 ERROR billing retry budget exhausted
+2026-12-03T09:02:44 INFO search index ok
+2026-12-03T09:03:10 ERROR gateway upstream timeout code=504
+2026-12-03T09:04:01 ERROR billing charge failed code=502
+2026-12-03T09:05:00 INFO auth token refreshed
+2026-12-03T09:06:12 ERROR auth signature mismatch
