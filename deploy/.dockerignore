@@ -1,0 +1,9 @@
+.git
+.github
+_gen
+runs
+benchmarks
+__pycache__
+*.pyc
+data
+.env

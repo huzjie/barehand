@@ -1,0 +1,32 @@
+services:
+  barehand:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: barehand:1.0
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      BAREHAND_WORKSPACE: /work
+    volumes:
+      - ../runs:/work
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    command: ["python", "-m", "barehand", "doctor"]
+
+  control-plane:
+    image: barehand:1.0
+    ports:
+      - "8787:8787"
+    environment:
+      BAREHAND_WORKSPACE: /work
+    volumes:
+      - ../runs:/work
+    command: ["python", "-m", "barehand", "serve", "--host", "0.0.0.0", "--port", "8787"]
+    read_only: true
+    tmpfs:
+      - /tmp

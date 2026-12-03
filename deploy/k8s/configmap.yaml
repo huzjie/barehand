@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: barehand-config
+  namespace: barehand
+data:
+  minimal.yaml: |
+    run:
+      name: k8s
+      provider: openai
+      model: gpt-6-astra
+      max_turns: 24
+      max_cost: 1.0
+      max_wall: 600
+      workspace: /work
+      out_dir: /work/runs
+    tools:
+      mode: single
+      default_timeout: 30
+      max_timeout: 600
+    sandbox:
+      deny_network: true
+      allow_write: [/work]
+    meter:
+      show: true

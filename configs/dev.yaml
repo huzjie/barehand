@@ -1,0 +1,15 @@
+# Local development: network allowed, looser limits. Never use in production.
+run:
+  name: dev
+  provider: mock
+  model: deepseek-v4-pro
+  max_turns: 60
+  max_cost: 5.0
+sandbox:
+  deny_network: false
+  allow_write: [.]
+  deny_read: [.env, "*.pem", "*.key"]
+tools:
+  max_timeout: 900
+meter:
+  show: true

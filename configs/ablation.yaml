@@ -1,0 +1,11 @@
+# One axis at a time - the ablation, expressed as config rather than prose.
+run:
+  name: ablation
+  provider: mock
+  model: claude-opus-5.5
+eval:
+  tasks: [triage, patch, inventory]
+  seeds: 5
+  variants: [minimal, menu10, fixed_timeout, no_editable_history, no_meter]
+meter:
+  show: false

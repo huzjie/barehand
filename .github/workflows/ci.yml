@@ -1,0 +1,36 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: byte-compile
+        run: python -m compileall -q barehand examples tests
+      - name: doctor
+        run: python -m barehand doctor
+      - name: tests
+        run: python tests/run_all.py
+      - name: prompt audit gate
+        run: python scripts/check_prompt.py
+      - name: docs links
+        run: python scripts/check_docs.py .
+
+  smoke-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m barehand eval --variants minimal --tasks triage,patch --seeds 1 --suite smoke

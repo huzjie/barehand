@@ -1,0 +1,26 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: barehand-egress
+  namespace: barehand
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: barehand
+  policyTypes: ["Egress", "Ingress"]
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: ingress-nginx
+      ports:
+        - protocol: TCP
+          port: 8787
+  egress:
+    # DNS only. The model endpoint is reached through the in-cluster egress
+    # proxy; the sandbox's text-level network denial is a guard, not a control.
+    - to:
+        - namespaceSelector: {}
+      ports:
+        - protocol: UDP
+          port: 53

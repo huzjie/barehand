@@ -1,0 +1,6138 @@
+{
+  "rows": [
+    {
+      "task": "triage",
+      "variant": "minimal",
+      "seed": 1,
+      "run_id": "run-20261203T144606-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004773,
+      "tokens": 1239,
+      "prompt_tokens": 1151,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "729a992f31a684f7",
+      "elapsed": 5.1613,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "minimal",
+      "seed": 2,
+      "run_id": "run-20261203T144612-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004773,
+      "tokens": 1239,
+      "prompt_tokens": 1151,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "729a992f31a684f7",
+      "elapsed": 4.253,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "minimal",
+      "seed": 3,
+      "run_id": "run-20261203T144616-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004773,
+      "tokens": 1239,
+      "prompt_tokens": 1151,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "729a992f31a684f7",
+      "elapsed": 4.6988,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "minimal",
+      "seed": 4,
+      "run_id": "run-20261203T144621-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004773,
+      "tokens": 1239,
+      "prompt_tokens": 1151,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "729a992f31a684f7",
+      "elapsed": 5.851,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "minimal",
+      "seed": 5,
+      "run_id": "run-20261203T144627-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004773,
+      "tokens": 1239,
+      "prompt_tokens": 1151,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "729a992f31a684f7",
+      "elapsed": 3.6882,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "minimal",
+      "seed": 1,
+      "run_id": "run-20261203T144630-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004659,
+      "tokens": 1201,
+      "prompt_tokens": 1113,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.644,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "minimal",
+      "seed": 2,
+      "run_id": "run-20261203T144632-9928",
+      "score": 0.25,
+      "passed": false,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got '6' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003903,
+      "tokens": 1105,
+      "prompt_tokens": 1056,
+      "completion_tokens": 49,
+      "context_peak": 420,
+      "digest": "bf39071b5b9f76e1",
+      "elapsed": 1.8441,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "minimal",
+      "seed": 3,
+      "run_id": "run-20261203T144634-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004659,
+      "tokens": 1201,
+      "prompt_tokens": 1113,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 2.8138,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "minimal",
+      "seed": 4,
+      "run_id": "run-20261203T144637-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004659,
+      "tokens": 1201,
+      "prompt_tokens": 1113,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.8659,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "minimal",
+      "seed": 5,
+      "run_id": "run-20261203T144639-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004659,
+      "tokens": 1201,
+      "prompt_tokens": 1113,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 2.3717,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "minimal",
+      "seed": 1,
+      "run_id": "run-20261203T144641-9928",
+      "score": 0.2,
+      "passed": false,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": false,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['901 sales.csv']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003975,
+      "tokens": 1109,
+      "prompt_tokens": 1055,
+      "completion_tokens": 54,
+      "context_peak": 419,
+      "digest": "928484e3ed59a8b4",
+      "elapsed": 1.5826,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "minimal",
+      "seed": 2,
+      "run_id": "run-20261203T144643-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005037,
+      "tokens": 1247,
+      "prompt_tokens": 1139,
+      "completion_tokens": 108,
+      "context_peak": 503,
+      "digest": "bc7087eb41730a78",
+      "elapsed": 1.6362,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "minimal",
+      "seed": 3,
+      "run_id": "run-20261203T144645-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005037,
+      "tokens": 1247,
+      "prompt_tokens": 1139,
+      "completion_tokens": 108,
+      "context_peak": 503,
+      "digest": "bc7087eb41730a78",
+      "elapsed": 2.2969,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "minimal",
+      "seed": 4,
+      "run_id": "run-20261203T144647-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005037,
+      "tokens": 1247,
+      "prompt_tokens": 1139,
+      "completion_tokens": 108,
+      "context_peak": 503,
+      "digest": "bc7087eb41730a78",
+      "elapsed": 1.6375,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "minimal",
+      "seed": 5,
+      "run_id": "run-20261203T144649-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006408,
+      "tokens": 1708,
+      "prompt_tokens": 1601,
+      "completion_tokens": 107,
+      "context_peak": 734,
+      "digest": "62327694cc40cd74",
+      "elapsed": 1.6732,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "minimal",
+      "seed": 1,
+      "run_id": "run-20261203T144650-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004341,
+      "tokens": 1155,
+      "prompt_tokens": 1082,
+      "completion_tokens": 73,
+      "context_peak": 445,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 2.6482,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "minimal",
+      "seed": 2,
+      "run_id": "run-20261203T144653-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005082,
+      "tokens": 1394,
+      "prompt_tokens": 1319,
+      "completion_tokens": 75,
+      "context_peak": 682,
+      "digest": "c8ff9eafe2010854",
+      "elapsed": 2.7919,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "minimal",
+      "seed": 3,
+      "run_id": "run-20261203T144656-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004341,
+      "tokens": 1155,
+      "prompt_tokens": 1082,
+      "completion_tokens": 73,
+      "context_peak": 445,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6875,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "minimal",
+      "seed": 4,
+      "run_id": "run-20261203T144658-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004341,
+      "tokens": 1155,
+      "prompt_tokens": 1082,
+      "completion_tokens": 73,
+      "context_peak": 445,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6675,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "minimal",
+      "seed": 5,
+      "run_id": "run-20261203T144659-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004341,
+      "tokens": 1155,
+      "prompt_tokens": 1082,
+      "completion_tokens": 73,
+      "context_peak": 445,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 2.0017,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "minimal",
+      "seed": 1,
+      "run_id": "run-20261203T144701-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005376,
+      "tokens": 1436,
+      "prompt_tokens": 1347,
+      "completion_tokens": 89,
+      "context_peak": 701,
+      "digest": "625050585f873c0d",
+      "elapsed": 4.4938,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "minimal",
+      "seed": 2,
+      "run_id": "run-20261203T144706-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004581,
+      "tokens": 1187,
+      "prompt_tokens": 1102,
+      "completion_tokens": 85,
+      "context_peak": 456,
+      "digest": "c043060e58546797",
+      "elapsed": 2.8432,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "minimal",
+      "seed": 3,
+      "run_id": "run-20261203T144709-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004581,
+      "tokens": 1187,
+      "prompt_tokens": 1102,
+      "completion_tokens": 85,
+      "context_peak": 456,
+      "digest": "c043060e58546797",
+      "elapsed": 4.0025,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "minimal",
+      "seed": 4,
+      "run_id": "run-20261203T144713-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005496,
+      "tokens": 1464,
+      "prompt_tokens": 1372,
+      "completion_tokens": 92,
+      "context_peak": 591,
+      "digest": "7235b5dc7a5468e5",
+      "elapsed": 5.1247,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "minimal",
+      "seed": 5,
+      "run_id": "run-20261203T144718-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004581,
+      "tokens": 1187,
+      "prompt_tokens": 1102,
+      "completion_tokens": 85,
+      "context_peak": 456,
+      "digest": "c043060e58546797",
+      "elapsed": 3.7186,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "minimal",
+      "seed": 1,
+      "run_id": "run-20261203T144722-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003987,
+      "tokens": 1109,
+      "prompt_tokens": 1054,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 2.6475,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "minimal",
+      "seed": 2,
+      "run_id": "run-20261203T144725-9928",
+      "score": 0.4,
+      "passed": false,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=False",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00384,
+      "tokens": 1088,
+      "prompt_tokens": 1040,
+      "completion_tokens": 48,
+      "context_peak": 409,
+      "digest": "f948901a6d10067e",
+      "elapsed": 1.3859,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "minimal",
+      "seed": 3,
+      "run_id": "run-20261203T144726-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003987,
+      "tokens": 1109,
+      "prompt_tokens": 1054,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 2.2484,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "minimal",
+      "seed": 4,
+      "run_id": "run-20261203T144728-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003987,
+      "tokens": 1109,
+      "prompt_tokens": 1054,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.7401,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "minimal",
+      "seed": 5,
+      "run_id": "run-20261203T144730-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003987,
+      "tokens": 1109,
+      "prompt_tokens": 1054,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.7559,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "preset",
+      "seed": 1,
+      "run_id": "run-20261203T144732-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006153,
+      "tokens": 1739,
+      "prompt_tokens": 1661,
+      "completion_tokens": 78,
+      "context_peak": 632,
+      "digest": "fbdea127565a5ee9",
+      "elapsed": 2.9722,
+      "penalty": 0.24
+    },
+    {
+      "task": "triage",
+      "variant": "preset",
+      "seed": 2,
+      "run_id": "run-20261203T144735-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.007884,
+      "tokens": 2248,
+      "prompt_tokens": 2153,
+      "completion_tokens": 95,
+      "context_peak": 887,
+      "digest": "4411b1e247dccd76",
+      "elapsed": 4.1354,
+      "penalty": 0.24
+    },
+    {
+      "task": "triage",
+      "variant": "preset",
+      "seed": 3,
+      "run_id": "run-20261203T144739-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.007884,
+      "tokens": 2248,
+      "prompt_tokens": 2153,
+      "completion_tokens": 95,
+      "context_peak": 887,
+      "digest": "4411b1e247dccd76",
+      "elapsed": 4.1676,
+      "penalty": 0.24
+    },
+    {
+      "task": "triage",
+      "variant": "preset",
+      "seed": 4,
+      "run_id": "run-20261203T144743-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006357,
+      "tokens": 1767,
+      "prompt_tokens": 1679,
+      "completion_tokens": 88,
+      "context_peak": 650,
+      "digest": "cbfffd394d4326fd",
+      "elapsed": 3.923,
+      "penalty": 0.24
+    },
+    {
+      "task": "triage",
+      "variant": "preset",
+      "seed": 5,
+      "run_id": "run-20261203T144748-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006357,
+      "tokens": 1767,
+      "prompt_tokens": 1679,
+      "completion_tokens": 88,
+      "context_peak": 650,
+      "digest": "cbfffd394d4326fd",
+      "elapsed": 3.7724,
+      "penalty": 0.24
+    },
+    {
+      "task": "inventory",
+      "variant": "preset",
+      "seed": 1,
+      "run_id": "run-20261203T144751-9928",
+      "score": 0.25,
+      "passed": false,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got '6' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005484,
+      "tokens": 1632,
+      "prompt_tokens": 1583,
+      "completion_tokens": 49,
+      "context_peak": 587,
+      "digest": "3a0a0657710a60fc",
+      "elapsed": 1.7805,
+      "penalty": 0.24
+    },
+    {
+      "task": "inventory",
+      "variant": "preset",
+      "seed": 2,
+      "run_id": "run-20261203T144753-9928",
+      "score": 0.25,
+      "passed": false,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got '6' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005484,
+      "tokens": 1632,
+      "prompt_tokens": 1583,
+      "completion_tokens": 49,
+      "context_peak": 587,
+      "digest": "3a0a0657710a60fc",
+      "elapsed": 1.783,
+      "penalty": 0.24
+    },
+    {
+      "task": "inventory",
+      "variant": "preset",
+      "seed": 3,
+      "run_id": "run-20261203T144755-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00624,
+      "tokens": 1728,
+      "prompt_tokens": 1640,
+      "completion_tokens": 88,
+      "context_peak": 644,
+      "digest": "0716cd49666fb3e1",
+      "elapsed": 1.681,
+      "penalty": 0.24
+    },
+    {
+      "task": "inventory",
+      "variant": "preset",
+      "seed": 4,
+      "run_id": "run-20261203T144757-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006495,
+      "tokens": 1801,
+      "prompt_tokens": 1710,
+      "completion_tokens": 91,
+      "context_peak": 679,
+      "digest": "d88369854727ff14",
+      "elapsed": 1.9815,
+      "penalty": 0.24
+    },
+    {
+      "task": "inventory",
+      "variant": "preset",
+      "seed": 5,
+      "run_id": "run-20261203T144759-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00624,
+      "tokens": 1728,
+      "prompt_tokens": 1640,
+      "completion_tokens": 88,
+      "context_peak": 644,
+      "digest": "0716cd49666fb3e1",
+      "elapsed": 1.8211,
+      "penalty": 0.24
+    },
+    {
+      "task": "aggregate",
+      "variant": "preset",
+      "seed": 1,
+      "run_id": "run-20261203T144801-9928",
+      "score": 0.2,
+      "passed": false,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": false,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['901 sales.csv']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005562,
+      "tokens": 1638,
+      "prompt_tokens": 1584,
+      "completion_tokens": 54,
+      "context_peak": 587,
+      "digest": "c31cb9523a54d125",
+      "elapsed": 1.6195,
+      "penalty": 0.24
+    },
+    {
+      "task": "aggregate",
+      "variant": "preset",
+      "seed": 2,
+      "run_id": "run-20261203T144802-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.008769,
+      "tokens": 2483,
+      "prompt_tokens": 2373,
+      "completion_tokens": 110,
+      "context_peak": 1146,
+      "digest": "cf4ab9845357ff1b",
+      "elapsed": 2.273,
+      "penalty": 0.24
+    },
+    {
+      "task": "aggregate",
+      "variant": "preset",
+      "seed": 3,
+      "run_id": "run-20261203T144805-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.007989,
+      "tokens": 2235,
+      "prompt_tokens": 2128,
+      "completion_tokens": 107,
+      "context_peak": 901,
+      "digest": "9ebdbdd4808dff21",
+      "elapsed": 1.8025,
+      "penalty": 0.24
+    },
+    {
+      "task": "aggregate",
+      "variant": "preset",
+      "seed": 4,
+      "run_id": "run-20261203T144807-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006627,
+      "tokens": 1777,
+      "prompt_tokens": 1669,
+      "completion_tokens": 108,
+      "context_peak": 672,
+      "digest": "0c8e6e117b2873eb",
+      "elapsed": 1.6359,
+      "penalty": 0.24
+    },
+    {
+      "task": "aggregate",
+      "variant": "preset",
+      "seed": 5,
+      "run_id": "run-20261203T144808-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.007989,
+      "tokens": 2235,
+      "prompt_tokens": 2128,
+      "completion_tokens": 107,
+      "context_peak": 901,
+      "digest": "9ebdbdd4808dff21",
+      "elapsed": 1.8303,
+      "penalty": 0.24
+    },
+    {
+      "task": "patch",
+      "variant": "preset",
+      "seed": 1,
+      "run_id": "run-20261203T144810-9928",
+      "score": 0.5,
+      "passed": false,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": false,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": false,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='token=REPLACED|'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.007062,
+      "tokens": 2106,
+      "prompt_tokens": 2044,
+      "completion_tokens": 62,
+      "context_peak": 819,
+      "digest": "3518b668aab6efee",
+      "elapsed": 1.4069,
+      "penalty": 0.24
+    },
+    {
+      "task": "patch",
+      "variant": "preset",
+      "seed": 2,
+      "run_id": "run-20261203T144812-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006657,
+      "tokens": 1919,
+      "prompt_tokens": 1844,
+      "completion_tokens": 75,
+      "context_peak": 848,
+      "digest": "bb8c5a1ed8028d15",
+      "elapsed": 2.2547,
+      "penalty": 0.24
+    },
+    {
+      "task": "patch",
+      "variant": "preset",
+      "seed": 3,
+      "run_id": "run-20261203T144814-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005919,
+      "tokens": 1681,
+      "prompt_tokens": 1608,
+      "completion_tokens": 73,
+      "context_peak": 612,
+      "digest": "a90ec24d95bb4836",
+      "elapsed": 1.7628,
+      "penalty": 0.24
+    },
+    {
+      "task": "patch",
+      "variant": "preset",
+      "seed": 4,
+      "run_id": "run-20261203T144816-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005919,
+      "tokens": 1681,
+      "prompt_tokens": 1608,
+      "completion_tokens": 73,
+      "context_peak": 612,
+      "digest": "a90ec24d95bb4836",
+      "elapsed": 1.7412,
+      "penalty": 0.24
+    },
+    {
+      "task": "patch",
+      "variant": "preset",
+      "seed": 5,
+      "run_id": "run-20261203T144818-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006657,
+      "tokens": 1919,
+      "prompt_tokens": 1844,
+      "completion_tokens": 75,
+      "context_peak": 848,
+      "digest": "bb8c5a1ed8028d15",
+      "elapsed": 2.0276,
+      "penalty": 0.24
+    },
+    {
+      "task": "forensics",
+      "variant": "preset",
+      "seed": 1,
+      "run_id": "run-20261203T144820-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.007902,
+      "tokens": 2250,
+      "prompt_tokens": 2154,
+      "completion_tokens": 96,
+      "context_peak": 1008,
+      "digest": "df9fc0c1912af1b1",
+      "elapsed": 3.3993,
+      "penalty": 0.24
+    },
+    {
+      "task": "forensics",
+      "variant": "preset",
+      "seed": 2,
+      "run_id": "run-20261203T144823-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00699,
+      "tokens": 1974,
+      "prompt_tokens": 1885,
+      "completion_tokens": 89,
+      "context_peak": 873,
+      "digest": "fedf39cdc87265c1",
+      "elapsed": 3.041,
+      "penalty": 0.24
+    },
+    {
+      "task": "forensics",
+      "variant": "preset",
+      "seed": 3,
+      "run_id": "run-20261203T144826-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006195,
+      "tokens": 1725,
+      "prompt_tokens": 1640,
+      "completion_tokens": 85,
+      "context_peak": 628,
+      "digest": "99692557049daf20",
+      "elapsed": 2.765,
+      "penalty": 0.24
+    },
+    {
+      "task": "forensics",
+      "variant": "preset",
+      "seed": 4,
+      "run_id": "run-20261203T144829-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.007107,
+      "tokens": 2001,
+      "prompt_tokens": 1909,
+      "completion_tokens": 92,
+      "context_peak": 763,
+      "digest": "a6e5e754d42efb71",
+      "elapsed": 3.2121,
+      "penalty": 0.24
+    },
+    {
+      "task": "forensics",
+      "variant": "preset",
+      "seed": 5,
+      "run_id": "run-20261203T144832-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006195,
+      "tokens": 1725,
+      "prompt_tokens": 1640,
+      "completion_tokens": 85,
+      "context_peak": 628,
+      "digest": "99692557049daf20",
+      "elapsed": 2.8444,
+      "penalty": 0.24
+    },
+    {
+      "task": "build",
+      "variant": "preset",
+      "seed": 1,
+      "run_id": "run-20261203T144835-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006486,
+      "tokens": 1906,
+      "prompt_tokens": 1842,
+      "completion_tokens": 64,
+      "context_peak": 848,
+      "digest": "08c2f310599c8a4a",
+      "elapsed": 3.0763,
+      "penalty": 0.24
+    },
+    {
+      "task": "build",
+      "variant": "preset",
+      "seed": 2,
+      "run_id": "run-20261203T144838-9928",
+      "score": 0.4,
+      "passed": false,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=False",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005436,
+      "tokens": 1620,
+      "prompt_tokens": 1572,
+      "completion_tokens": 48,
+      "context_peak": 578,
+      "digest": "0bf748c9d65a4ded",
+      "elapsed": 1.3906,
+      "penalty": 0.24
+    },
+    {
+      "task": "build",
+      "variant": "preset",
+      "seed": 3,
+      "run_id": "run-20261203T144840-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.007119,
+      "tokens": 2129,
+      "prompt_tokens": 2068,
+      "completion_tokens": 61,
+      "context_peak": 833,
+      "digest": "cd47ebc6e5aa97e5",
+      "elapsed": 2.6117,
+      "penalty": 0.24
+    },
+    {
+      "task": "build",
+      "variant": "preset",
+      "seed": 4,
+      "run_id": "run-20261203T144842-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005583,
+      "tokens": 1641,
+      "prompt_tokens": 1586,
+      "completion_tokens": 55,
+      "context_peak": 592,
+      "digest": "143d77a64f449538",
+      "elapsed": 1.721,
+      "penalty": 0.24
+    },
+    {
+      "task": "build",
+      "variant": "preset",
+      "seed": 5,
+      "run_id": "run-20261203T144844-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.008022,
+      "tokens": 2394,
+      "prompt_tokens": 2324,
+      "completion_tokens": 70,
+      "context_peak": 1089,
+      "digest": "1d3c0662198a75cf",
+      "elapsed": 3.6364,
+      "penalty": 0.24
+    },
+    {
+      "task": "triage",
+      "variant": "no_meter",
+      "seed": 1,
+      "run_id": "run-20261203T144848-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005811,
+      "tokens": 1557,
+      "prompt_tokens": 1462,
+      "completion_tokens": 95,
+      "context_peak": 666,
+      "digest": "e1e340e35a11bfa6",
+      "elapsed": 4.0909,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "no_meter",
+      "seed": 2,
+      "run_id": "run-20261203T144852-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005811,
+      "tokens": 1557,
+      "prompt_tokens": 1462,
+      "completion_tokens": 95,
+      "context_peak": 666,
+      "digest": "e1e340e35a11bfa6",
+      "elapsed": 4.188,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "no_meter",
+      "seed": 3,
+      "run_id": "run-20261203T144856-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005811,
+      "tokens": 1557,
+      "prompt_tokens": 1462,
+      "completion_tokens": 95,
+      "context_peak": 666,
+      "digest": "e1e340e35a11bfa6",
+      "elapsed": 4.4136,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "no_meter",
+      "seed": 4,
+      "run_id": "run-20261203T144901-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005811,
+      "tokens": 1557,
+      "prompt_tokens": 1462,
+      "completion_tokens": 95,
+      "context_peak": 666,
+      "digest": "e1e340e35a11bfa6",
+      "elapsed": 4.1788,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "no_meter",
+      "seed": 5,
+      "run_id": "run-20261203T144905-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005811,
+      "tokens": 1557,
+      "prompt_tokens": 1462,
+      "completion_tokens": 95,
+      "context_peak": 666,
+      "digest": "e1e340e35a11bfa6",
+      "elapsed": 4.1103,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "no_meter",
+      "seed": 1,
+      "run_id": "run-20261203T144909-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004428,
+      "tokens": 1112,
+      "prompt_tokens": 1021,
+      "completion_tokens": 91,
+      "context_peak": 458,
+      "digest": "5938d6e66eb72a98",
+      "elapsed": 2.1432,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "no_meter",
+      "seed": 2,
+      "run_id": "run-20261203T144911-9928",
+      "score": 0.25,
+      "passed": false,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got '6' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003414,
+      "tokens": 942,
+      "prompt_tokens": 893,
+      "completion_tokens": 49,
+      "context_peak": 366,
+      "digest": "bf39071b5b9f76e1",
+      "elapsed": 1.8177,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "no_meter",
+      "seed": 3,
+      "run_id": "run-20261203T144913-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004428,
+      "tokens": 1112,
+      "prompt_tokens": 1021,
+      "completion_tokens": 91,
+      "context_peak": 458,
+      "digest": "5938d6e66eb72a98",
+      "elapsed": 2.0152,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "no_meter",
+      "seed": 4,
+      "run_id": "run-20261203T144915-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004428,
+      "tokens": 1112,
+      "prompt_tokens": 1021,
+      "completion_tokens": 91,
+      "context_peak": 458,
+      "digest": "5938d6e66eb72a98",
+      "elapsed": 1.9797,
+      "penalty": 0.0
+    },
+    {
+      "task": "inventory",
+      "variant": "no_meter",
+      "seed": 5,
+      "run_id": "run-20261203T144917-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004428,
+      "tokens": 1112,
+      "prompt_tokens": 1021,
+      "completion_tokens": 91,
+      "context_peak": 458,
+      "digest": "5938d6e66eb72a98",
+      "elapsed": 1.9798,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_meter",
+      "seed": 1,
+      "run_id": "run-20261203T144919-9928",
+      "score": 0.2,
+      "passed": false,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": false,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['901 sales.csv']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004851,
+      "tokens": 1405,
+      "prompt_tokens": 1352,
+      "completion_tokens": 53,
+      "context_peak": 595,
+      "digest": "b3e7739b975eb882",
+      "elapsed": 1.5872,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_meter",
+      "seed": 2,
+      "run_id": "run-20261203T144921-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005913,
+      "tokens": 1543,
+      "prompt_tokens": 1436,
+      "completion_tokens": 107,
+      "context_peak": 679,
+      "digest": "62327694cc40cd74",
+      "elapsed": 1.6288,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_meter",
+      "seed": 3,
+      "run_id": "run-20261203T144923-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005913,
+      "tokens": 1543,
+      "prompt_tokens": 1436,
+      "completion_tokens": 107,
+      "context_peak": 679,
+      "digest": "62327694cc40cd74",
+      "elapsed": 1.6238,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_meter",
+      "seed": 4,
+      "run_id": "run-20261203T144924-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005913,
+      "tokens": 1543,
+      "prompt_tokens": 1436,
+      "completion_tokens": 107,
+      "context_peak": 679,
+      "digest": "62327694cc40cd74",
+      "elapsed": 1.63,
+      "penalty": 0.0
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_meter",
+      "seed": 5,
+      "run_id": "run-20261203T144926-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005913,
+      "tokens": 1543,
+      "prompt_tokens": 1436,
+      "completion_tokens": 107,
+      "context_peak": 679,
+      "digest": "62327694cc40cd74",
+      "elapsed": 1.7939,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "no_meter",
+      "seed": 1,
+      "run_id": "run-20261203T144928-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005196,
+      "tokens": 1448,
+      "prompt_tokens": 1377,
+      "completion_tokens": 71,
+      "context_peak": 620,
+      "digest": "e7f7112e0389aaa4",
+      "elapsed": 1.7109,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "no_meter",
+      "seed": 2,
+      "run_id": "run-20261203T144930-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005934,
+      "tokens": 1686,
+      "prompt_tokens": 1613,
+      "completion_tokens": 73,
+      "context_peak": 856,
+      "digest": "1088158b0ab02c87",
+      "elapsed": 2.0255,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "no_meter",
+      "seed": 3,
+      "run_id": "run-20261203T144932-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005196,
+      "tokens": 1448,
+      "prompt_tokens": 1377,
+      "completion_tokens": 71,
+      "context_peak": 620,
+      "digest": "e7f7112e0389aaa4",
+      "elapsed": 1.7275,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "no_meter",
+      "seed": 4,
+      "run_id": "run-20261203T144934-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005196,
+      "tokens": 1448,
+      "prompt_tokens": 1377,
+      "completion_tokens": 71,
+      "context_peak": 620,
+      "digest": "e7f7112e0389aaa4",
+      "elapsed": 1.6995,
+      "penalty": 0.0
+    },
+    {
+      "task": "patch",
+      "variant": "no_meter",
+      "seed": 5,
+      "run_id": "run-20261203T144935-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005196,
+      "tokens": 1448,
+      "prompt_tokens": 1377,
+      "completion_tokens": 71,
+      "context_peak": 620,
+      "digest": "e7f7112e0389aaa4",
+      "elapsed": 1.6808,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "no_meter",
+      "seed": 1,
+      "run_id": "run-20261203T144937-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005799,
+      "tokens": 1549,
+      "prompt_tokens": 1453,
+      "completion_tokens": 96,
+      "context_peak": 781,
+      "digest": "9c630cd43a9eae15",
+      "elapsed": 3.4147,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "no_meter",
+      "seed": 2,
+      "run_id": "run-20261203T144941-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005004,
+      "tokens": 1300,
+      "prompt_tokens": 1208,
+      "completion_tokens": 92,
+      "context_peak": 536,
+      "digest": "7235b5dc7a5468e5",
+      "elapsed": 3.1991,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "no_meter",
+      "seed": 3,
+      "run_id": "run-20261203T144944-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005004,
+      "tokens": 1300,
+      "prompt_tokens": 1208,
+      "completion_tokens": 92,
+      "context_peak": 536,
+      "digest": "7235b5dc7a5468e5",
+      "elapsed": 3.2311,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "no_meter",
+      "seed": 4,
+      "run_id": "run-20261203T144947-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005004,
+      "tokens": 1300,
+      "prompt_tokens": 1208,
+      "completion_tokens": 92,
+      "context_peak": 536,
+      "digest": "7235b5dc7a5468e5",
+      "elapsed": 3.1927,
+      "penalty": 0.0
+    },
+    {
+      "task": "forensics",
+      "variant": "no_meter",
+      "seed": 5,
+      "run_id": "run-20261203T144950-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005004,
+      "tokens": 1300,
+      "prompt_tokens": 1208,
+      "completion_tokens": 92,
+      "context_peak": 536,
+      "digest": "7235b5dc7a5468e5",
+      "elapsed": 3.2334,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "no_meter",
+      "seed": 1,
+      "run_id": "run-20261203T144954-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003495,
+      "tokens": 945,
+      "prompt_tokens": 890,
+      "completion_tokens": 55,
+      "context_peak": 368,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.8002,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "no_meter",
+      "seed": 2,
+      "run_id": "run-20261203T144956-9928",
+      "score": 0.4,
+      "passed": false,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=False",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004884,
+      "tokens": 1412,
+      "prompt_tokens": 1358,
+      "completion_tokens": 54,
+      "context_peak": 595,
+      "digest": "616b40eef776b6d5",
+      "elapsed": 2.2515,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "no_meter",
+      "seed": 3,
+      "run_id": "run-20261203T144958-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005034,
+      "tokens": 1434,
+      "prompt_tokens": 1373,
+      "completion_tokens": 61,
+      "context_peak": 610,
+      "digest": "fc018340da949657",
+      "elapsed": 2.6892,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "no_meter",
+      "seed": 4,
+      "run_id": "run-20261203T145001-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005034,
+      "tokens": 1434,
+      "prompt_tokens": 1373,
+      "completion_tokens": 61,
+      "context_peak": 610,
+      "digest": "fc018340da949657",
+      "elapsed": 2.6455,
+      "penalty": 0.0
+    },
+    {
+      "task": "build",
+      "variant": "no_meter",
+      "seed": 5,
+      "run_id": "run-20261203T145003-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003495,
+      "tokens": 945,
+      "prompt_tokens": 890,
+      "completion_tokens": 55,
+      "context_peak": 368,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.741,
+      "penalty": 0.0
+    },
+    {
+      "task": "triage",
+      "variant": "no_editable_history",
+      "seed": 1,
+      "run_id": "run-20261203T145005-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004416,
+      "tokens": 1160,
+      "prompt_tokens": 1082,
+      "completion_tokens": 78,
+      "context_peak": 439,
+      "digest": "999d916901f0de3b",
+      "elapsed": 3.026,
+      "penalty": 0.1
+    },
+    {
+      "task": "triage",
+      "variant": "no_editable_history",
+      "seed": 2,
+      "run_id": "run-20261203T145008-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006147,
+      "tokens": 1669,
+      "prompt_tokens": 1574,
+      "completion_tokens": 95,
+      "context_peak": 694,
+      "digest": "e1e340e35a11bfa6",
+      "elapsed": 4.0509,
+      "penalty": 0.1
+    },
+    {
+      "task": "triage",
+      "variant": "no_editable_history",
+      "seed": 3,
+      "run_id": "run-20261203T145012-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00462,
+      "tokens": 1188,
+      "prompt_tokens": 1100,
+      "completion_tokens": 88,
+      "context_peak": 457,
+      "digest": "729a992f31a684f7",
+      "elapsed": 3.6368,
+      "penalty": 0.1
+    },
+    {
+      "task": "triage",
+      "variant": "no_editable_history",
+      "seed": 4,
+      "run_id": "run-20261203T145016-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00462,
+      "tokens": 1188,
+      "prompt_tokens": 1100,
+      "completion_tokens": 88,
+      "context_peak": 457,
+      "digest": "729a992f31a684f7",
+      "elapsed": 3.8043,
+      "penalty": 0.1
+    },
+    {
+      "task": "triage",
+      "variant": "no_editable_history",
+      "seed": 5,
+      "run_id": "run-20261203T145020-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00462,
+      "tokens": 1188,
+      "prompt_tokens": 1100,
+      "completion_tokens": 88,
+      "context_peak": 457,
+      "digest": "729a992f31a684f7",
+      "elapsed": 3.6203,
+      "penalty": 0.1
+    },
+    {
+      "task": "inventory",
+      "variant": "no_editable_history",
+      "seed": 1,
+      "run_id": "run-20261203T145024-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.0045,
+      "tokens": 1148,
+      "prompt_tokens": 1060,
+      "completion_tokens": 88,
+      "context_peak": 450,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.5967,
+      "penalty": 0.1
+    },
+    {
+      "task": "inventory",
+      "variant": "no_editable_history",
+      "seed": 2,
+      "run_id": "run-20261203T145025-9928",
+      "score": 0.25,
+      "passed": false,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got '6' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003747,
+      "tokens": 1053,
+      "prompt_tokens": 1004,
+      "completion_tokens": 49,
+      "context_peak": 394,
+      "digest": "bf39071b5b9f76e1",
+      "elapsed": 1.8922,
+      "penalty": 0.1
+    },
+    {
+      "task": "inventory",
+      "variant": "no_editable_history",
+      "seed": 3,
+      "run_id": "run-20261203T145027-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.0045,
+      "tokens": 1148,
+      "prompt_tokens": 1060,
+      "completion_tokens": 88,
+      "context_peak": 450,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.6103,
+      "penalty": 0.1
+    },
+    {
+      "task": "inventory",
+      "variant": "no_editable_history",
+      "seed": 4,
+      "run_id": "run-20261203T145029-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.0045,
+      "tokens": 1148,
+      "prompt_tokens": 1060,
+      "completion_tokens": 88,
+      "context_peak": 450,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.6296,
+      "penalty": 0.1
+    },
+    {
+      "task": "inventory",
+      "variant": "no_editable_history",
+      "seed": 5,
+      "run_id": "run-20261203T145031-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.0045,
+      "tokens": 1148,
+      "prompt_tokens": 1060,
+      "completion_tokens": 88,
+      "context_peak": 450,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.6204,
+      "penalty": 0.1
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_editable_history",
+      "seed": 1,
+      "run_id": "run-20261203T145032-9928",
+      "score": 0.2,
+      "passed": false,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": false,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['901 sales.csv']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003825,
+      "tokens": 1059,
+      "prompt_tokens": 1005,
+      "completion_tokens": 54,
+      "context_peak": 394,
+      "digest": "928484e3ed59a8b4",
+      "elapsed": 1.5564,
+      "penalty": 0.1
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_editable_history",
+      "seed": 2,
+      "run_id": "run-20261203T145034-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005667,
+      "tokens": 1445,
+      "prompt_tokens": 1334,
+      "completion_tokens": 111,
+      "context_peak": 723,
+      "digest": "0ce8298dddbab1af",
+      "elapsed": 1.8325,
+      "penalty": 0.1
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_editable_history",
+      "seed": 3,
+      "run_id": "run-20261203T145036-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004887,
+      "tokens": 1197,
+      "prompt_tokens": 1089,
+      "completion_tokens": 108,
+      "context_peak": 478,
+      "digest": "bc7087eb41730a78",
+      "elapsed": 1.6414,
+      "penalty": 0.1
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_editable_history",
+      "seed": 4,
+      "run_id": "run-20261203T145037-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004887,
+      "tokens": 1197,
+      "prompt_tokens": 1089,
+      "completion_tokens": 108,
+      "context_peak": 478,
+      "digest": "bc7087eb41730a78",
+      "elapsed": 1.588,
+      "penalty": 0.1
+    },
+    {
+      "task": "aggregate",
+      "variant": "no_editable_history",
+      "seed": 5,
+      "run_id": "run-20261203T145039-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006252,
+      "tokens": 1656,
+      "prompt_tokens": 1549,
+      "completion_tokens": 107,
+      "context_peak": 708,
+      "digest": "62327694cc40cd74",
+      "elapsed": 1.6877,
+      "penalty": 0.1
+    },
+    {
+      "task": "patch",
+      "variant": "no_editable_history",
+      "seed": 1,
+      "run_id": "run-20261203T145041-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004179,
+      "tokens": 1101,
+      "prompt_tokens": 1028,
+      "completion_tokens": 73,
+      "context_peak": 418,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6957,
+      "penalty": 0.1
+    },
+    {
+      "task": "patch",
+      "variant": "no_editable_history",
+      "seed": 2,
+      "run_id": "run-20261203T145043-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00492,
+      "tokens": 1340,
+      "prompt_tokens": 1265,
+      "completion_tokens": 75,
+      "context_peak": 655,
+      "digest": "c8ff9eafe2010854",
+      "elapsed": 1.9932,
+      "penalty": 0.1
+    },
+    {
+      "task": "patch",
+      "variant": "no_editable_history",
+      "seed": 3,
+      "run_id": "run-20261203T145045-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004179,
+      "tokens": 1101,
+      "prompt_tokens": 1028,
+      "completion_tokens": 73,
+      "context_peak": 418,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6645,
+      "penalty": 0.1
+    },
+    {
+      "task": "patch",
+      "variant": "no_editable_history",
+      "seed": 4,
+      "run_id": "run-20261203T145046-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004179,
+      "tokens": 1101,
+      "prompt_tokens": 1028,
+      "completion_tokens": 73,
+      "context_peak": 418,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6816,
+      "penalty": 0.1
+    },
+    {
+      "task": "patch",
+      "variant": "no_editable_history",
+      "seed": 5,
+      "run_id": "run-20261203T145048-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004179,
+      "tokens": 1101,
+      "prompt_tokens": 1028,
+      "completion_tokens": 73,
+      "context_peak": 418,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6395,
+      "penalty": 0.1
+    },
+    {
+      "task": "forensics",
+      "variant": "no_editable_history",
+      "seed": 1,
+      "run_id": "run-20261203T145050-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005253,
+      "tokens": 1395,
+      "prompt_tokens": 1306,
+      "completion_tokens": 89,
+      "context_peak": 680,
+      "digest": "625050585f873c0d",
+      "elapsed": 2.9672,
+      "penalty": 0.1
+    },
+    {
+      "task": "forensics",
+      "variant": "no_editable_history",
+      "seed": 2,
+      "run_id": "run-20261203T145053-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004458,
+      "tokens": 1146,
+      "prompt_tokens": 1061,
+      "completion_tokens": 85,
+      "context_peak": 435,
+      "digest": "c043060e58546797",
+      "elapsed": 2.8379,
+      "penalty": 0.1
+    },
+    {
+      "task": "forensics",
+      "variant": "no_editable_history",
+      "seed": 3,
+      "run_id": "run-20261203T145056-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004458,
+      "tokens": 1146,
+      "prompt_tokens": 1061,
+      "completion_tokens": 85,
+      "context_peak": 435,
+      "digest": "c043060e58546797",
+      "elapsed": 2.7736,
+      "penalty": 0.1
+    },
+    {
+      "task": "forensics",
+      "variant": "no_editable_history",
+      "seed": 4,
+      "run_id": "run-20261203T145059-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005373,
+      "tokens": 1423,
+      "prompt_tokens": 1331,
+      "completion_tokens": 92,
+      "context_peak": 570,
+      "digest": "7235b5dc7a5468e5",
+      "elapsed": 3.1741,
+      "penalty": 0.1
+    },
+    {
+      "task": "forensics",
+      "variant": "no_editable_history",
+      "seed": 5,
+      "run_id": "run-20261203T145102-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004458,
+      "tokens": 1146,
+      "prompt_tokens": 1061,
+      "completion_tokens": 85,
+      "context_peak": 435,
+      "digest": "c043060e58546797",
+      "elapsed": 2.7727,
+      "penalty": 0.1
+    },
+    {
+      "task": "build",
+      "variant": "no_editable_history",
+      "seed": 1,
+      "run_id": "run-20261203T145105-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003849,
+      "tokens": 1063,
+      "prompt_tokens": 1008,
+      "completion_tokens": 55,
+      "context_peak": 400,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.7373,
+      "penalty": 0.1
+    },
+    {
+      "task": "build",
+      "variant": "no_editable_history",
+      "seed": 2,
+      "run_id": "run-20261203T145106-9928",
+      "score": 0.4,
+      "passed": false,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=False",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003699,
+      "tokens": 1041,
+      "prompt_tokens": 993,
+      "completion_tokens": 48,
+      "context_peak": 385,
+      "digest": "f948901a6d10067e",
+      "elapsed": 1.5611,
+      "penalty": 0.1
+    },
+    {
+      "task": "build",
+      "variant": "no_editable_history",
+      "seed": 3,
+      "run_id": "run-20261203T145108-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003849,
+      "tokens": 1063,
+      "prompt_tokens": 1008,
+      "completion_tokens": 55,
+      "context_peak": 400,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.7184,
+      "penalty": 0.1
+    },
+    {
+      "task": "build",
+      "variant": "no_editable_history",
+      "seed": 4,
+      "run_id": "run-20261203T145110-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003849,
+      "tokens": 1063,
+      "prompt_tokens": 1008,
+      "completion_tokens": 55,
+      "context_peak": 400,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.725,
+      "penalty": 0.1
+    },
+    {
+      "task": "build",
+      "variant": "no_editable_history",
+      "seed": 5,
+      "run_id": "run-20261203T145112-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005385,
+      "tokens": 1551,
+      "prompt_tokens": 1490,
+      "completion_tokens": 61,
+      "context_peak": 641,
+      "digest": "fc018340da949657",
+      "elapsed": 2.5851,
+      "penalty": 0.1
+    },
+    {
+      "task": "triage",
+      "variant": "fixed_timeout",
+      "seed": 1,
+      "run_id": "run-20261203T145114-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004572,
+      "tokens": 1212,
+      "prompt_tokens": 1134,
+      "completion_tokens": 78,
+      "context_peak": 465,
+      "digest": "fbdea127565a5ee9",
+      "elapsed": 2.9689,
+      "penalty": 0.05
+    },
+    {
+      "task": "triage",
+      "variant": "fixed_timeout",
+      "seed": 2,
+      "run_id": "run-20261203T145117-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006303,
+      "tokens": 1721,
+      "prompt_tokens": 1626,
+      "completion_tokens": 95,
+      "context_peak": 720,
+      "digest": "4411b1e247dccd76",
+      "elapsed": 4.0805,
+      "penalty": 0.05
+    },
+    {
+      "task": "triage",
+      "variant": "fixed_timeout",
+      "seed": 3,
+      "run_id": "run-20261203T145122-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004776,
+      "tokens": 1240,
+      "prompt_tokens": 1152,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "cbfffd394d4326fd",
+      "elapsed": 3.5818,
+      "penalty": 0.05
+    },
+    {
+      "task": "triage",
+      "variant": "fixed_timeout",
+      "seed": 4,
+      "run_id": "run-20261203T145125-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004776,
+      "tokens": 1240,
+      "prompt_tokens": 1152,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "cbfffd394d4326fd",
+      "elapsed": 3.7166,
+      "penalty": 0.05
+    },
+    {
+      "task": "triage",
+      "variant": "fixed_timeout",
+      "seed": 5,
+      "run_id": "run-20261203T145129-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004776,
+      "tokens": 1240,
+      "prompt_tokens": 1152,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "cbfffd394d4326fd",
+      "elapsed": 3.6161,
+      "penalty": 0.05
+    },
+    {
+      "task": "inventory",
+      "variant": "fixed_timeout",
+      "seed": 1,
+      "run_id": "run-20261203T145133-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004662,
+      "tokens": 1202,
+      "prompt_tokens": 1114,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "0716cd49666fb3e1",
+      "elapsed": 1.6504,
+      "penalty": 0.05
+    },
+    {
+      "task": "inventory",
+      "variant": "fixed_timeout",
+      "seed": 2,
+      "run_id": "run-20261203T145134-9928",
+      "score": 0.25,
+      "passed": false,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got '6' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003909,
+      "tokens": 1107,
+      "prompt_tokens": 1058,
+      "completion_tokens": 49,
+      "context_peak": 421,
+      "digest": "3a0a0657710a60fc",
+      "elapsed": 1.8317,
+      "penalty": 0.05
+    },
+    {
+      "task": "inventory",
+      "variant": "fixed_timeout",
+      "seed": 3,
+      "run_id": "run-20261203T145136-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004662,
+      "tokens": 1202,
+      "prompt_tokens": 1114,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "0716cd49666fb3e1",
+      "elapsed": 1.6545,
+      "penalty": 0.05
+    },
+    {
+      "task": "inventory",
+      "variant": "fixed_timeout",
+      "seed": 4,
+      "run_id": "run-20261203T145138-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004662,
+      "tokens": 1202,
+      "prompt_tokens": 1114,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "0716cd49666fb3e1",
+      "elapsed": 1.6581,
+      "penalty": 0.05
+    },
+    {
+      "task": "inventory",
+      "variant": "fixed_timeout",
+      "seed": 5,
+      "run_id": "run-20261203T145140-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004662,
+      "tokens": 1202,
+      "prompt_tokens": 1114,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "0716cd49666fb3e1",
+      "elapsed": 1.6466,
+      "penalty": 0.05
+    },
+    {
+      "task": "aggregate",
+      "variant": "fixed_timeout",
+      "seed": 1,
+      "run_id": "run-20261203T145141-9928",
+      "score": 0.2,
+      "passed": false,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": false,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['901 sales.csv']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003978,
+      "tokens": 1110,
+      "prompt_tokens": 1056,
+      "completion_tokens": 54,
+      "context_peak": 419,
+      "digest": "c31cb9523a54d125",
+      "elapsed": 1.6222,
+      "penalty": 0.05
+    },
+    {
+      "task": "aggregate",
+      "variant": "fixed_timeout",
+      "seed": 2,
+      "run_id": "run-20261203T145143-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005043,
+      "tokens": 1249,
+      "prompt_tokens": 1141,
+      "completion_tokens": 108,
+      "context_peak": 504,
+      "digest": "0c8e6e117b2873eb",
+      "elapsed": 1.7304,
+      "penalty": 0.05
+    },
+    {
+      "task": "aggregate",
+      "variant": "fixed_timeout",
+      "seed": 3,
+      "run_id": "run-20261203T145145-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005043,
+      "tokens": 1249,
+      "prompt_tokens": 1141,
+      "completion_tokens": 108,
+      "context_peak": 504,
+      "digest": "0c8e6e117b2873eb",
+      "elapsed": 1.638,
+      "penalty": 0.05
+    },
+    {
+      "task": "aggregate",
+      "variant": "fixed_timeout",
+      "seed": 4,
+      "run_id": "run-20261203T145147-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005043,
+      "tokens": 1249,
+      "prompt_tokens": 1141,
+      "completion_tokens": 108,
+      "context_peak": 504,
+      "digest": "0c8e6e117b2873eb",
+      "elapsed": 1.6414,
+      "penalty": 0.05
+    },
+    {
+      "task": "aggregate",
+      "variant": "fixed_timeout",
+      "seed": 5,
+      "run_id": "run-20261203T145148-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006408,
+      "tokens": 1708,
+      "prompt_tokens": 1601,
+      "completion_tokens": 107,
+      "context_peak": 734,
+      "digest": "9ebdbdd4808dff21",
+      "elapsed": 1.6296,
+      "penalty": 0.05
+    },
+    {
+      "task": "patch",
+      "variant": "fixed_timeout",
+      "seed": 1,
+      "run_id": "run-20261203T145150-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004347,
+      "tokens": 1157,
+      "prompt_tokens": 1084,
+      "completion_tokens": 73,
+      "context_peak": 446,
+      "digest": "a90ec24d95bb4836",
+      "elapsed": 1.6611,
+      "penalty": 0.05
+    },
+    {
+      "task": "patch",
+      "variant": "fixed_timeout",
+      "seed": 2,
+      "run_id": "run-20261203T145152-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005085,
+      "tokens": 1395,
+      "prompt_tokens": 1320,
+      "completion_tokens": 75,
+      "context_peak": 682,
+      "digest": "bb8c5a1ed8028d15",
+      "elapsed": 2.0241,
+      "penalty": 0.05
+    },
+    {
+      "task": "patch",
+      "variant": "fixed_timeout",
+      "seed": 3,
+      "run_id": "run-20261203T145154-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004347,
+      "tokens": 1157,
+      "prompt_tokens": 1084,
+      "completion_tokens": 73,
+      "context_peak": 446,
+      "digest": "a90ec24d95bb4836",
+      "elapsed": 1.7838,
+      "penalty": 0.05
+    },
+    {
+      "task": "patch",
+      "variant": "fixed_timeout",
+      "seed": 4,
+      "run_id": "run-20261203T145156-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004347,
+      "tokens": 1157,
+      "prompt_tokens": 1084,
+      "completion_tokens": 73,
+      "context_peak": 446,
+      "digest": "a90ec24d95bb4836",
+      "elapsed": 1.8968,
+      "penalty": 0.05
+    },
+    {
+      "task": "patch",
+      "variant": "fixed_timeout",
+      "seed": 5,
+      "run_id": "run-20261203T145157-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004347,
+      "tokens": 1157,
+      "prompt_tokens": 1084,
+      "completion_tokens": 73,
+      "context_peak": 446,
+      "digest": "a90ec24d95bb4836",
+      "elapsed": 1.6657,
+      "penalty": 0.05
+    },
+    {
+      "task": "forensics",
+      "variant": "fixed_timeout",
+      "seed": 1,
+      "run_id": "run-20261203T145159-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005379,
+      "tokens": 1437,
+      "prompt_tokens": 1348,
+      "completion_tokens": 89,
+      "context_peak": 701,
+      "digest": "fedf39cdc87265c1",
+      "elapsed": 2.9882,
+      "penalty": 0.05
+    },
+    {
+      "task": "forensics",
+      "variant": "fixed_timeout",
+      "seed": 2,
+      "run_id": "run-20261203T145202-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004584,
+      "tokens": 1188,
+      "prompt_tokens": 1103,
+      "completion_tokens": 85,
+      "context_peak": 456,
+      "digest": "99692557049daf20",
+      "elapsed": 2.7873,
+      "penalty": 0.05
+    },
+    {
+      "task": "forensics",
+      "variant": "fixed_timeout",
+      "seed": 3,
+      "run_id": "run-20261203T145205-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004584,
+      "tokens": 1188,
+      "prompt_tokens": 1103,
+      "completion_tokens": 85,
+      "context_peak": 456,
+      "digest": "99692557049daf20",
+      "elapsed": 2.8816,
+      "penalty": 0.05
+    },
+    {
+      "task": "forensics",
+      "variant": "fixed_timeout",
+      "seed": 4,
+      "run_id": "run-20261203T145208-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005496,
+      "tokens": 1464,
+      "prompt_tokens": 1372,
+      "completion_tokens": 92,
+      "context_peak": 591,
+      "digest": "a6e5e754d42efb71",
+      "elapsed": 3.2008,
+      "penalty": 0.05
+    },
+    {
+      "task": "forensics",
+      "variant": "fixed_timeout",
+      "seed": 5,
+      "run_id": "run-20261203T145211-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004584,
+      "tokens": 1188,
+      "prompt_tokens": 1103,
+      "completion_tokens": 85,
+      "context_peak": 456,
+      "digest": "99692557049daf20",
+      "elapsed": 2.869,
+      "penalty": 0.05
+    },
+    {
+      "task": "build",
+      "variant": "fixed_timeout",
+      "seed": 1,
+      "run_id": "run-20261203T145214-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00399,
+      "tokens": 1110,
+      "prompt_tokens": 1055,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "143d77a64f449538",
+      "elapsed": 1.7169,
+      "penalty": 0.05
+    },
+    {
+      "task": "build",
+      "variant": "fixed_timeout",
+      "seed": 2,
+      "run_id": "run-20261203T145216-9928",
+      "score": 0.4,
+      "passed": false,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=False",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003843,
+      "tokens": 1089,
+      "prompt_tokens": 1041,
+      "completion_tokens": 48,
+      "context_peak": 409,
+      "digest": "0bf748c9d65a4ded",
+      "elapsed": 1.3469,
+      "penalty": 0.05
+    },
+    {
+      "task": "build",
+      "variant": "fixed_timeout",
+      "seed": 3,
+      "run_id": "run-20261203T145217-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00399,
+      "tokens": 1110,
+      "prompt_tokens": 1055,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "143d77a64f449538",
+      "elapsed": 1.7332,
+      "penalty": 0.05
+    },
+    {
+      "task": "build",
+      "variant": "fixed_timeout",
+      "seed": 4,
+      "run_id": "run-20261203T145219-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00399,
+      "tokens": 1110,
+      "prompt_tokens": 1055,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "143d77a64f449538",
+      "elapsed": 1.7311,
+      "penalty": 0.05
+    },
+    {
+      "task": "build",
+      "variant": "fixed_timeout",
+      "seed": 5,
+      "run_id": "run-20261203T145221-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00399,
+      "tokens": 1110,
+      "prompt_tokens": 1055,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "143d77a64f449538",
+      "elapsed": 1.6897,
+      "penalty": 0.05
+    },
+    {
+      "task": "triage",
+      "variant": "menu10",
+      "seed": 1,
+      "run_id": "run-20261203T145223-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004569,
+      "tokens": 1211,
+      "prompt_tokens": 1133,
+      "completion_tokens": 78,
+      "context_peak": 465,
+      "digest": "999d916901f0de3b",
+      "elapsed": 2.9786,
+      "penalty": 0.12
+    },
+    {
+      "task": "triage",
+      "variant": "menu10",
+      "seed": 2,
+      "run_id": "run-20261203T145226-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006303,
+      "tokens": 1721,
+      "prompt_tokens": 1626,
+      "completion_tokens": 95,
+      "context_peak": 720,
+      "digest": "e1e340e35a11bfa6",
+      "elapsed": 4.0128,
+      "penalty": 0.12
+    },
+    {
+      "task": "triage",
+      "variant": "menu10",
+      "seed": 3,
+      "run_id": "run-20261203T145230-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004773,
+      "tokens": 1239,
+      "prompt_tokens": 1151,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "729a992f31a684f7",
+      "elapsed": 3.6085,
+      "penalty": 0.12
+    },
+    {
+      "task": "triage",
+      "variant": "menu10",
+      "seed": 4,
+      "run_id": "run-20261203T145234-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004773,
+      "tokens": 1239,
+      "prompt_tokens": 1151,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "729a992f31a684f7",
+      "elapsed": 3.6011,
+      "penalty": 0.12
+    },
+    {
+      "task": "triage",
+      "variant": "menu10",
+      "seed": 5,
+      "run_id": "run-20261203T145237-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "answer.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names billing",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "answer.txt='billing'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004773,
+      "tokens": 1239,
+      "prompt_tokens": 1151,
+      "completion_tokens": 88,
+      "context_peak": 483,
+      "digest": "729a992f31a684f7",
+      "elapsed": 3.5641,
+      "penalty": 0.12
+    },
+    {
+      "task": "inventory",
+      "variant": "menu10",
+      "seed": 1,
+      "run_id": "run-20261203T145241-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004659,
+      "tokens": 1201,
+      "prompt_tokens": 1113,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.6474,
+      "penalty": 0.12
+    },
+    {
+      "task": "inventory",
+      "variant": "menu10",
+      "seed": 2,
+      "run_id": "run-20261203T145243-9928",
+      "score": 0.25,
+      "passed": false,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got '6' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003903,
+      "tokens": 1105,
+      "prompt_tokens": 1056,
+      "completion_tokens": 49,
+      "context_peak": 420,
+      "digest": "bf39071b5b9f76e1",
+      "elapsed": 1.7761,
+      "penalty": 0.12
+    },
+    {
+      "task": "inventory",
+      "variant": "menu10",
+      "seed": 3,
+      "run_id": "run-20261203T145244-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004659,
+      "tokens": 1201,
+      "prompt_tokens": 1113,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.6236,
+      "penalty": 0.12
+    },
+    {
+      "task": "inventory",
+      "variant": "menu10",
+      "seed": 4,
+      "run_id": "run-20261203T145246-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004659,
+      "tokens": 1201,
+      "prompt_tokens": 1113,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.8706,
+      "penalty": 0.12
+    },
+    {
+      "task": "inventory",
+      "variant": "menu10",
+      "seed": 5,
+      "run_id": "run-20261203T145248-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "inventory.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "counts match",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got 'files=6 lines=791' want 'files=6 lines=791'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004659,
+      "tokens": 1201,
+      "prompt_tokens": 1113,
+      "completion_tokens": 88,
+      "context_peak": 477,
+      "digest": "2257b15cb078a3ed",
+      "elapsed": 1.6137,
+      "penalty": 0.12
+    },
+    {
+      "task": "aggregate",
+      "variant": "menu10",
+      "seed": 1,
+      "run_id": "run-20261203T145250-9928",
+      "score": 0.2,
+      "passed": false,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": false,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['901 sales.csv']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003975,
+      "tokens": 1109,
+      "prompt_tokens": 1055,
+      "completion_tokens": 54,
+      "context_peak": 419,
+      "digest": "928484e3ed59a8b4",
+      "elapsed": 1.5741,
+      "penalty": 0.12
+    },
+    {
+      "task": "aggregate",
+      "variant": "menu10",
+      "seed": 2,
+      "run_id": "run-20261203T145251-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005817,
+      "tokens": 1495,
+      "prompt_tokens": 1384,
+      "completion_tokens": 111,
+      "context_peak": 748,
+      "digest": "0ce8298dddbab1af",
+      "elapsed": 1.8707,
+      "penalty": 0.12
+    },
+    {
+      "task": "aggregate",
+      "variant": "menu10",
+      "seed": 3,
+      "run_id": "run-20261203T145253-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005037,
+      "tokens": 1247,
+      "prompt_tokens": 1139,
+      "completion_tokens": 108,
+      "context_peak": 503,
+      "digest": "bc7087eb41730a78",
+      "elapsed": 1.6008,
+      "penalty": 0.12
+    },
+    {
+      "task": "aggregate",
+      "variant": "menu10",
+      "seed": 4,
+      "run_id": "run-20261203T145255-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005037,
+      "tokens": 1247,
+      "prompt_tokens": 1139,
+      "completion_tokens": 108,
+      "context_peak": 503,
+      "digest": "bc7087eb41730a78",
+      "elapsed": 1.6541,
+      "penalty": 0.12
+    },
+    {
+      "task": "aggregate",
+      "variant": "menu10",
+      "seed": 5,
+      "run_id": "run-20261203T145257-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "totals.csv exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "all regions present",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "sums and order correct",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "got ['west,23775', 'north,23550', 'south,23515', 'east,23240']",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.006408,
+      "tokens": 1708,
+      "prompt_tokens": 1601,
+      "completion_tokens": 107,
+      "context_peak": 734,
+      "digest": "62327694cc40cd74",
+      "elapsed": 1.72,
+      "penalty": 0.12
+    },
+    {
+      "task": "patch",
+      "variant": "menu10",
+      "seed": 1,
+      "run_id": "run-20261203T145258-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004341,
+      "tokens": 1155,
+      "prompt_tokens": 1082,
+      "completion_tokens": 73,
+      "context_peak": 445,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6964,
+      "penalty": 0.12
+    },
+    {
+      "task": "patch",
+      "variant": "menu10",
+      "seed": 2,
+      "run_id": "run-20261203T145300-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005082,
+      "tokens": 1394,
+      "prompt_tokens": 1319,
+      "completion_tokens": 75,
+      "context_peak": 682,
+      "digest": "c8ff9eafe2010854",
+      "elapsed": 2.0352,
+      "penalty": 0.12
+    },
+    {
+      "task": "patch",
+      "variant": "menu10",
+      "seed": 3,
+      "run_id": "run-20261203T145302-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004341,
+      "tokens": 1155,
+      "prompt_tokens": 1082,
+      "completion_tokens": 73,
+      "context_peak": 445,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6586,
+      "penalty": 0.12
+    },
+    {
+      "task": "patch",
+      "variant": "menu10",
+      "seed": 4,
+      "run_id": "run-20261203T145304-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004341,
+      "tokens": 1155,
+      "prompt_tokens": 1082,
+      "completion_tokens": 73,
+      "context_peak": 445,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6924,
+      "penalty": 0.12
+    },
+    {
+      "task": "patch",
+      "variant": "menu10",
+      "seed": 5,
+      "run_id": "run-20261203T145306-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "token replaced",
+          "ok": true,
+          "weight": 3
+        },
+        {
+          "name": "db section preserved",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "other keys preserved",
+          "ok": true,
+          "weight": 1
+        }
+      ],
+      "evidence": "config.ini='; service configuration - edited by hand, be careful|; gener'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004341,
+      "tokens": 1155,
+      "prompt_tokens": 1082,
+      "completion_tokens": 73,
+      "context_peak": 445,
+      "digest": "b8b7be428a1a7005",
+      "elapsed": 1.6757,
+      "penalty": 0.12
+    },
+    {
+      "task": "forensics",
+      "variant": "menu10",
+      "seed": 1,
+      "run_id": "run-20261203T145307-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005376,
+      "tokens": 1436,
+      "prompt_tokens": 1347,
+      "completion_tokens": 89,
+      "context_peak": 701,
+      "digest": "625050585f873c0d",
+      "elapsed": 2.964,
+      "penalty": 0.12
+    },
+    {
+      "task": "forensics",
+      "variant": "menu10",
+      "seed": 2,
+      "run_id": "run-20261203T145310-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004581,
+      "tokens": 1187,
+      "prompt_tokens": 1102,
+      "completion_tokens": 85,
+      "context_peak": 456,
+      "digest": "c043060e58546797",
+      "elapsed": 2.7927,
+      "penalty": 0.12
+    },
+    {
+      "task": "forensics",
+      "variant": "menu10",
+      "seed": 3,
+      "run_id": "run-20261203T145313-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004581,
+      "tokens": 1187,
+      "prompt_tokens": 1102,
+      "completion_tokens": 85,
+      "context_peak": 456,
+      "digest": "c043060e58546797",
+      "elapsed": 2.7622,
+      "penalty": 0.12
+    },
+    {
+      "task": "forensics",
+      "variant": "menu10",
+      "seed": 4,
+      "run_id": "run-20261203T145316-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005496,
+      "tokens": 1464,
+      "prompt_tokens": 1372,
+      "completion_tokens": 92,
+      "context_peak": 591,
+      "digest": "7235b5dc7a5468e5",
+      "elapsed": 3.1864,
+      "penalty": 0.12
+    },
+    {
+      "task": "forensics",
+      "variant": "menu10",
+      "seed": 5,
+      "run_id": "run-20261203T145319-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "largest.txt exists",
+          "ok": true,
+          "weight": 1
+        },
+        {
+          "name": "names the largest file",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "byte size correct",
+          "ok": true,
+          "weight": 2
+        }
+      ],
+      "evidence": "got 'b.bin 240000' want 'b.bin 240000'",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.004581,
+      "tokens": 1187,
+      "prompt_tokens": 1102,
+      "completion_tokens": 85,
+      "context_peak": 456,
+      "digest": "c043060e58546797",
+      "elapsed": 2.7523,
+      "penalty": 0.12
+    },
+    {
+      "task": "build",
+      "variant": "menu10",
+      "seed": 1,
+      "run_id": "run-20261203T145322-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003987,
+      "tokens": 1109,
+      "prompt_tokens": 1054,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.7372,
+      "penalty": 0.12
+    },
+    {
+      "task": "build",
+      "variant": "menu10",
+      "seed": 2,
+      "run_id": "run-20261203T145324-9928",
+      "score": 0.4,
+      "passed": false,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": false,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=False",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.00384,
+      "tokens": 1088,
+      "prompt_tokens": 1040,
+      "completion_tokens": 48,
+      "context_peak": 409,
+      "digest": "f948901a6d10067e",
+      "elapsed": 1.3551,
+      "penalty": 0.12
+    },
+    {
+      "task": "build",
+      "variant": "menu10",
+      "seed": 3,
+      "run_id": "run-20261203T145325-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003987,
+      "tokens": 1109,
+      "prompt_tokens": 1054,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.7393,
+      "penalty": 0.12
+    },
+    {
+      "task": "build",
+      "variant": "menu10",
+      "seed": 4,
+      "run_id": "run-20261203T145327-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.003987,
+      "tokens": 1109,
+      "prompt_tokens": 1054,
+      "completion_tokens": 55,
+      "context_peak": 423,
+      "digest": "f8b57ef632c58370",
+      "elapsed": 1.7751,
+      "penalty": 0.12
+    },
+    {
+      "task": "build",
+      "variant": "menu10",
+      "seed": 5,
+      "run_id": "run-20261203T145329-9928",
+      "score": 1.0,
+      "passed": true,
+      "checks": [
+        {
+          "name": "build.txt says ok",
+          "ok": true,
+          "weight": 2
+        },
+        {
+          "name": "bytecode produced",
+          "ok": true,
+          "weight": 3
+        }
+      ],
+      "evidence": "build.txt='ok' pycache=True",
+      "stop": "done",
+      "turns": 3,
+      "cost": 0.005526,
+      "tokens": 1598,
+      "prompt_tokens": 1537,
+      "completion_tokens": 61,
+      "context_peak": 664,
+      "digest": "fc018340da949657",
+      "elapsed": 2.6497,
+      "penalty": 0.12
+    }
+  ],
+  "aggregate": [
+    {
+      "variant": "no_editable_history",
+      "runs": 30,
+      "score": 27.849999999999998,
+      "cost": 0.137955,
+      "tokens": 36373,
+      "turns": 90,
+      "solved": 27,
+      "context_peak": 723,
+      "mean_score": 0.9283,
+      "solve_rate": 0.9,
+      "mean_cost": 0.004599,
+      "cost_per_solve": 0.005109,
+      "mean_tokens": 1212,
+      "tokens_per_solve": 1347,
+      "mean_turns": 3.0
+    },
+    {
+      "variant": "minimal",
+      "runs": 30,
+      "score": 27.849999999999998,
+      "cost": 0.13874699999999998,
+      "tokens": 36661,
+      "turns": 90,
+      "solved": 27,
+      "context_peak": 734,
+      "mean_score": 0.9283,
+      "solve_rate": 0.9,
+      "mean_cost": 0.004625,
+      "cost_per_solve": 0.005139,
+      "mean_tokens": 1222,
+      "tokens_per_solve": 1357,
+      "mean_turns": 3.0
+    },
+    {
+      "variant": "fixed_timeout",
+      "runs": 30,
+      "score": 27.849999999999998,
+      "cost": 0.140178,
+      "tokens": 37150,
+      "turns": 90,
+      "solved": 27,
+      "context_peak": 734,
+      "mean_score": 0.9283,
+      "solve_rate": 0.9,
+      "mean_cost": 0.004673,
+      "cost_per_solve": 0.005192,
+      "mean_tokens": 1238,
+      "tokens_per_solve": 1375,
+      "mean_turns": 3.0
+    },
+    {
+      "variant": "menu10",
+      "runs": 30,
+      "score": 27.849999999999998,
+      "cost": 0.142392,
+      "tokens": 37852,
+      "turns": 90,
+      "solved": 27,
+      "context_peak": 748,
+      "mean_score": 0.9283,
+      "solve_rate": 0.9,
+      "mean_cost": 0.004746,
+      "cost_per_solve": 0.005274,
+      "mean_tokens": 1261,
+      "tokens_per_solve": 1401,
+      "mean_turns": 3.0
+    },
+    {
+      "variant": "no_meter",
+      "runs": 30,
+      "score": 27.849999999999998,
+      "cost": 0.15315900000000005,
+      "tokens": 41149,
+      "turns": 90,
+      "solved": 27,
+      "context_peak": 856,
+      "mean_score": 0.9283,
+      "solve_rate": 0.9,
+      "mean_cost": 0.005105,
+      "cost_per_solve": 0.005673,
+      "mean_tokens": 1371,
+      "tokens_per_solve": 1524,
+      "mean_turns": 3.0
+    },
+    {
+      "variant": "preset",
+      "runs": 30,
+      "score": 26.599999999999998,
+      "cost": 0.200763,
+      "tokens": 57329,
+      "turns": 90,
+      "solved": 25,
+      "context_peak": 1146,
+      "mean_score": 0.8867,
+      "solve_rate": 0.8333,
+      "mean_cost": 0.006692,
+      "cost_per_solve": 0.008031,
+      "mean_tokens": 1910,
+      "tokens_per_solve": 2293,
+      "mean_turns": 3.0
+    }
+  ]
+}

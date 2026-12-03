@@ -1,0 +1,12 @@
+# Audit mode: the agent may look, not touch.
+run:
+  name: readonly
+  provider: mock
+  max_turns: 10
+sandbox:
+  deny_network: true
+  allow_write: []
+  deny_read: [.env, "*.pem", "id_rsa*"]
+tools:
+  mode: single
+  default_timeout: 15

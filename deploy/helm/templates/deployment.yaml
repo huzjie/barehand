@@ -1,0 +1,60 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "barehand.fullname" . }}
+  labels:
+    {{- include "barehand.labels" . | nindent 4 }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: {{ include "barehand.name" . }}
+      app.kubernetes.io/instance: {{ .Release.Name }}
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: {{ include "barehand.name" . }}
+        app.kubernetes.io/instance: {{ .Release.Name }}
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+      containers:
+        - name: barehand
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          args: ["python", "-m", "barehand", "serve", "--host", "0.0.0.0", "--port", "8787"]
+          ports:
+            - containerPort: 8787
+          env:
+            - name: BAREHAND_WORKSPACE
+              value: /work
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.provider.existingSecret }}
+                  key: {{ .Values.provider.existingSecretKey }}
+          volumeMounts:
+            - name: config
+              mountPath: /app/configs
+            - name: work
+              mountPath: /work
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8787
+          resources:
+            {{- toYaml .Values.resources | nindent 12 }}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+      volumes:
+        - name: config
+          configMap:
+            name: {{ include "barehand.fullname" . }}-config
+        - name: work
+          persistentVolumeClaim:
+            claimName: {{ include "barehand.fullname" . }}-work

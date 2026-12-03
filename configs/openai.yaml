@@ -1,0 +1,25 @@
+# Any OpenAI-compatible endpoint. Key comes from the environment, never the file.
+run:
+  name: openai
+  provider: openai
+  model: gpt-6-astra
+  max_turns: 30
+  max_cost: 3.0
+provider:
+  base_url: https://api.openai.com/v1
+  api_key_env: OPENAI_API_KEY
+  timeout: 90
+tools:
+  mode: single
+  default_timeout: 30
+  max_timeout: 600
+sandbox:
+  deny_network: true
+  allow_write: [.]
+meter:
+  show: true
+  pricing:
+    gpt-6-astra:
+      in: 2.5
+      out: 10.0
+      cached: 0.25

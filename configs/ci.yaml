@@ -1,0 +1,12 @@
+# CI: fast, quiet, deterministic.
+run:
+  name: ci
+  provider: mock
+  seed: 7
+  max_turns: 8
+  max_cost: 0.05
+  max_wall: 120
+meter:
+  show: false
+log:
+  level: error

@@ -1,0 +1,15 @@
+# Long builds: the model is told it may ask for minutes, not seconds.
+run:
+  name: long-build
+  provider: mock
+  max_turns: 20
+  max_wall: 3600
+  max_cost: 4.0
+tools:
+  default_timeout: 120
+  max_timeout: 1800
+  max_output: 20000
+history:
+  view_turns: 6
+prompt:
+  preset: minimal

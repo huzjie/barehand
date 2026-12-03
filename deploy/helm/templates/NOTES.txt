@@ -1,0 +1,8 @@
+barehand {{ .Chart.AppVersion }} is deployed as {{ include "barehand.fullname" . }}.
+
+  kubectl -n {{ .Release.Namespace }} port-forward svc/{{ include "barehand.fullname" . }} 8787:{{ .Values.service.port }}
+  open http://127.0.0.1:8787/health
+
+Budgets in force: {{ .Values.harness.maxTurns }} turns / ${{ .Values.harness.maxCost }} /
+{{ .Values.harness.maxWall }}s wall. Network denial: {{ .Values.harness.denyNetwork }}.
+The text-level deny list is a guard - keep the NetworkPolicy.

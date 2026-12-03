@@ -1,0 +1,21 @@
+# Production default: no network, no secrets, no writes outside the workspace.
+run:
+  name: strict
+  provider: mock
+  model: claude-opus-5.5
+  max_turns: 24
+  max_cost: 1.0
+  max_wall: 600
+sandbox:
+  deny_network: true
+  allow_write: [.]
+  deny_read: [.env, "*.pem", "*.key", "*.p12", "id_rsa*", "secrets/**", ".aws/**"]
+  deny_patterns: ["\\bhistory\\b", "\\bsystemctl\\b"]
+  max_output_bytes: 500000
+  scrub_env: [GITHUB_TOKEN, OPENAI_API_KEY, AWS_SECRET_ACCESS_KEY, SSH_AUTH_SOCK]
+history:
+  editable: true
+  view_turns: 6
+  compaction: none
+log:
+  level: info

@@ -1,0 +1,42 @@
+image:
+  repository: ghcr.io/example/barehand
+  tag: "1.0"
+  pullPolicy: IfNotPresent
+
+replicaCount: 1
+
+service:
+  type: ClusterIP
+  port: 80
+
+resources:
+  requests:
+    cpu: 200m
+    memory: 256Mi
+  limits:
+    cpu: "1"
+    memory: 1Gi
+
+harness:
+  maxTurns: 24
+  maxCost: 1.0
+  maxWall: 600
+  maxTimeout: 600
+  denyNetwork: true
+
+provider:
+  name: openai
+  model: gpt-6-astra
+  existingSecret: barehand-secrets
+  existingSecretKey: openai-api-key
+
+persistence:
+  size: 20Gi
+  storageClass: ""
+
+networkPolicy:
+  enabled: true
+
+ingress:
+  enabled: false
+  host: barehand.internal.example

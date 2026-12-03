@@ -1,0 +1,12 @@
+# HTTP control plane.
+run:
+  name: server
+  provider: mock
+  model: claude-opus-5.5
+  max_turns: 16
+  out_dir: runs
+server:
+  host: 127.0.0.1
+  port: 8787
+meter:
+  show: false

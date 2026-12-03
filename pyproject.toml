@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "barehand"
+version = "1.0.0"
+description = "A minimal agent harness runtime: one shell, model-chosen timeouts, self-editable history, a per-turn cost meter."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "barehand contributors" }]
+keywords = ["ai", "agent", "harness", "llm", "shell", "evaluation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX",
+  "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.scripts]
+barehand = "barehand.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/huzjie/barehand"
+Documentation = "https://github.com/huzjie/barehand/tree/main/docs"
+
+[tool.setuptools]
+packages = [
+  "barehand", "barehand.core", "barehand.config", "barehand.prompt",
+  "barehand.tools", "barehand.sandbox", "barehand.history", "barehand.meter",
+  "barehand.providers", "barehand.agent", "barehand.harness", "barehand.eval",
+  "barehand.replay", "barehand.obs", "barehand.server", "barehand.tui",
+  "barehand.web",
+]

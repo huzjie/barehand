@@ -1,0 +1,26 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "barehand.fullname" . }}-config
+  labels:
+    {{- include "barehand.labels" . | nindent 4 }}
+data:
+  minimal.yaml: |
+    run:
+      name: helm
+      provider: {{ .Values.provider.name }}
+      model: {{ .Values.provider.model }}
+      max_turns: {{ .Values.harness.maxTurns }}
+      max_cost: {{ .Values.harness.maxCost }}
+      max_wall: {{ .Values.harness.maxWall }}
+      workspace: /work
+      out_dir: /work/runs
+    tools:
+      mode: single
+      default_timeout: 30
+      max_timeout: {{ .Values.harness.maxTimeout }}
+    sandbox:
+      deny_network: {{ .Values.harness.denyNetwork }}
+      allow_write: [/work]
+    meter:
+      show: true

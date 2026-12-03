@@ -1,0 +1,10 @@
+apiVersion: v2
+name: barehand
+description: A minimal agent harness runtime - one shell, model-chosen timeouts, editable history, a cost meter.
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+keywords: [ai, agent, harness, llm]
+maintainers:
+  - name: barehand
+    url: https://github.com/huzjie/barehand
