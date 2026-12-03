@@ -187,7 +187,7 @@ deploy/        Dockerfile、compose、k8s 8 件、helm chart
 prompts/ recipes/ configs/ benchmarks/ scripts/
 ```
 
-289 个文件，零依赖，`python -m unittest` 全绿，`doctor` 14/14。
+249 个文件，零依赖，`python -m unittest` 全绿，`doctor` 14/14。
 
 ---
 
